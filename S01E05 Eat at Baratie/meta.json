@@ -1,0 +1,48 @@
+{
+  "title": "S1E5 - Eat at Baratie!",
+  "description": "S1:E5 — Kelompok Bajak Laut Topi Jerami menghadapi lawan pertama mereka. Di restoran ikan terapung, Luffy berteman dengan seorang koki dan Zoro berduel dengan panglima perang.",
+  "tags": [
+    "Season 1",
+    "S1:E5"
+  ],
+  "sourceFile": "S01E005_EAT AT BARATIE.mp4",
+  "segmentTime": 3,
+  "subtitles": [
+    {
+      "id": "indonesia",
+      "lang": "id",
+      "label": "Indonesia",
+      "file": "subs/indonesia.vtt",
+      "sourceFile": "internal#s:1 (mov_text)",
+      "cues": 604,
+      "default": true
+    },
+    {
+      "id": "english_cc",
+      "lang": "en",
+      "label": "English (CC)",
+      "file": "subs/english_cc.vtt",
+      "sourceFile": "internal#s:0 (mov_text)",
+      "cues": 706,
+      "default": false
+    }
+  ],
+  "posterSource": "netflix:S1E5",
+  "createdAt": "2026-01-01T11:56:00Z",
+  "audioTracks": [
+    {
+      "id": "audio_id",
+      "lang": "id",
+      "label": "Indonesia",
+      "default": true,
+      "uri": "audio_id/index.m3u8"
+    },
+    {
+      "id": "audio_en",
+      "lang": "en",
+      "label": "English",
+      "default": false,
+      "uri": "audio_en/index.m3u8"
+    }
+  ]
+}
